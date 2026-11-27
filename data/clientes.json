@@ -1,0 +1,2323 @@
+[
+  {
+    "customer_id": 1,
+    "nombre": "luis gómez 1",
+    "email": "user1@mail.com",
+    "fecha_nacimiento": "1957-03-30",
+    "region": "Occ",
+    "fecha_registro": "2022-04-15",
+    "preferencias": [
+      "Hogar",
+      "Limpieza",
+      "Juguete"
+    ]
+  },
+  {
+    "customer_id": 2,
+    "nombre": "Jorge Ramírez 2",
+    "email": "user2@mail.com",
+    "fecha_nacimiento": "1962-10-19",
+    "region": "occidente",
+    "fecha_registro": "2022-08-12",
+    "preferencias": [
+      "Electrónico",
+      "Alimento",
+      "Juguete"
+    ]
+  },
+  {
+    "customer_id": 3,
+    "nombre": "MARÍA LÓPEZ 3",
+    "email": "user3@mail.com",
+    "fecha_nacimiento": "2000-05-03",
+    "region": "Ote",
+    "fecha_registro": "2023-03-06",
+    "preferencias": [
+      "Alimento",
+      "Juguete",
+      "Limpieza"
+    ]
+  },
+  {
+    "customer_id": 4,
+    "nombre": "maría lópez 4",
+    "email": " user4@mail.com ",
+    "fecha_nacimiento": "1995-04-20",
+    "region": "Oriente",
+    "fecha_registro": "2022-12-15",
+    "preferencias": [
+      "Hogar",
+      "Alimento",
+      "Limpieza"
+    ]
+  },
+  {
+    "customer_id": 5,
+    "nombre": "Juan Martínez 5",
+    "email": "user5@mail.com",
+    "fecha_nacimiento": "12/12/1968",
+    "region": "occidente",
+    "fecha_registro": "2022-04-05",
+    "preferencias": [
+      "Hogar"
+    ]
+  },
+  {
+    "customer_id": 6,
+    "nombre": "DIEGO FERNÁNDEZ 6",
+    "email": "user6@mail.com",
+    "fecha_nacimiento": "1963-09-05",
+    "region": "C",
+    "fecha_registro": "2022-12-19",
+    "preferencias": []
+  },
+  {
+    "customer_id": 7,
+    "nombre": "elena díaz 7",
+    "email": "user7@mail.com",
+    "fecha_nacimiento": "1978-09-24",
+    "region": "oriente",
+    "fecha_registro": "2023-07-04",
+    "preferencias": [
+      "Lácteo"
+    ]
+  },
+  {
+    "customer_id": 8,
+    "nombre": "Luis Gómez 8",
+    "email": " user8@mail.com ",
+    "fecha_nacimiento": "1988-12-16",
+    "region": "centro",
+    "fecha_registro": "2023-10-06",
+    "preferencias": [
+      "Juguete"
+    ]
+  },
+  {
+    "customer_id": 9,
+    "nombre": "ELENA DÍAZ 9",
+    "email": "user9@mail.com",
+    "fecha_nacimiento": "1987-06-12",
+    "region": "Centro",
+    "fecha_registro": "2022-10-24",
+    "preferencias": [
+      "Limpieza",
+      "Alimento",
+      "Juguete"
+    ]
+  },
+  {
+    "customer_id": 10,
+    "nombre": "luis gómez 10",
+    "email": "user10@mail.com",
+    "fecha_nacimiento": "20/11/1975",
+    "region": "centro",
+    "fecha_registro": "2023-04-10",
+    "preferencias": [
+      "Electrónico"
+    ]
+  },
+  {
+    "customer_id": 11,
+    "nombre": "Laura Sánchez 11",
+    "email": "user11@mail.com",
+    "fecha_nacimiento": "1969-08-04",
+    "region": "centro",
+    "fecha_registro": "2023-12-01",
+    "preferencias": [
+      "Hogar",
+      "Limpieza"
+    ]
+  },
+  {
+    "customer_id": 12,
+    "nombre": "LUIS GÓMEZ 12",
+    "email": " user12@mail.com ",
+    "fecha_nacimiento": "1970-05-09",
+    "region": "Ote",
+    "fecha_registro": "2022-09-08",
+    "preferencias": []
+  },
+  {
+    "customer_id": 13,
+    "nombre": "carlos rodríguez 13",
+    "email": "user13@mail.com",
+    "fecha_nacimiento": "1996-06-21",
+    "region": "Centro",
+    "fecha_registro": "2022-11-29",
+    "preferencias": [
+      "Hogar",
+      "Juguete"
+    ]
+  },
+  {
+    "customer_id": 14,
+    "nombre": "Ana Pérez 14",
+    "email": "user14@mail.com",
+    "fecha_nacimiento": "1975-07-20",
+    "region": "Oriente",
+    "fecha_registro": "2022-10-02",
+    "preferencias": [
+      "Hogar"
+    ]
+  },
+  {
+    "customer_id": 15,
+    "nombre": "LUIS GÓMEZ 15",
+    "email": "user15@mail.com",
+    "fecha_nacimiento": "05/12/1973",
+    "region": "oriente",
+    "fecha_registro": "2023-02-10",
+    "preferencias": [
+      "Lácteo",
+      "Hogar",
+      "Limpieza"
+    ]
+  },
+  {
+    "customer_id": 16,
+    "nombre": "sofia torres 16",
+    "email": " user16@mail.com ",
+    "fecha_nacimiento": "1967-10-26",
+    "region": "Ote",
+    "fecha_registro": "2023-07-06",
+    "preferencias": [
+      "Limpieza",
+      "Lácteo"
+    ]
+  },
+  {
+    "customer_id": 17,
+    "nombre": "Juan Martínez 17",
+    "email": "user17@mail.com",
+    "fecha_nacimiento": "1993-06-08",
+    "region": "Occ",
+    "fecha_registro": "2023-06-06",
+    "preferencias": [
+      "Electrónico",
+      "Hogar",
+      "Limpieza"
+    ]
+  },
+  {
+    "customer_id": 18,
+    "nombre": "SOFIA TORRES 18",
+    "email": "user18@mail.com",
+    "fecha_nacimiento": "1963-02-26",
+    "region": "Occidente",
+    "fecha_registro": "2022-04-23",
+    "preferencias": []
+  },
+  {
+    "customer_id": 19,
+    "nombre": "carlos rodríguez 19",
+    "email": "user19@mail.com",
+    "fecha_nacimiento": "1969-05-09",
+    "region": "Oriente",
+    "fecha_registro": "2023-01-26",
+    "preferencias": [
+      "Electrónico",
+      "Juguete",
+      "Alimento"
+    ]
+  },
+  {
+    "customer_id": 20,
+    "nombre": "Elena Díaz 20",
+    "email": " user20@mail.com ",
+    "fecha_nacimiento": "28/12/1996",
+    "region": "occidente",
+    "fecha_registro": "2023-11-30",
+    "preferencias": [
+      "Hogar",
+      "Juguete",
+      "Alimento"
+    ]
+  },
+  {
+    "customer_id": 21,
+    "nombre": "JORGE RAMÍREZ 21",
+    "email": "user21@mail.com",
+    "fecha_nacimiento": "1978-12-09",
+    "region": "Oriente",
+    "fecha_registro": "2022-06-11",
+    "preferencias": [
+      "Hogar",
+      "Alimento",
+      "Lácteo"
+    ]
+  },
+  {
+    "customer_id": 22,
+    "nombre": "sofia torres 22",
+    "email": "user22@mail.com",
+    "fecha_nacimiento": "1955-04-17",
+    "region": "Ote",
+    "fecha_registro": "2022-04-19",
+    "preferencias": [
+      "Lácteo",
+      "Hogar",
+      "Limpieza"
+    ]
+  },
+  {
+    "customer_id": 23,
+    "nombre": "Juan Martínez 23",
+    "email": "user23@mail.com",
+    "fecha_nacimiento": "2000-07-18",
+    "region": "Occ",
+    "fecha_registro": "2023-07-07",
+    "preferencias": [
+      "Limpieza",
+      "Lácteo",
+      "Hogar"
+    ]
+  },
+  {
+    "customer_id": 24,
+    "nombre": "JORGE RAMÍREZ 24",
+    "email": " user24@mail.com ",
+    "fecha_nacimiento": "1955-01-19",
+    "region": "C",
+    "fecha_registro": "2023-05-16",
+    "preferencias": []
+  },
+  {
+    "customer_id": 25,
+    "nombre": "ana pérez 25",
+    "email": "user25@mail.com",
+    "fecha_nacimiento": "13/01/1965",
+    "region": "Occidente",
+    "fecha_registro": "2022-09-04",
+    "preferencias": [
+      "Hogar",
+      "Limpieza"
+    ]
+  },
+  {
+    "customer_id": 26,
+    "nombre": "Elena Díaz 26",
+    "email": "user26@mail.com",
+    "fecha_nacimiento": "1962-01-24",
+    "region": "oriente",
+    "fecha_registro": "2022-03-12",
+    "preferencias": [
+      "Lácteo"
+    ]
+  },
+  {
+    "customer_id": 27,
+    "nombre": "JORGE RAMÍREZ 27",
+    "email": "user27@mail.com",
+    "fecha_nacimiento": "1966-04-13",
+    "region": "oriente",
+    "fecha_registro": "2023-07-17",
+    "preferencias": [
+      "Lácteo"
+    ]
+  },
+  {
+    "customer_id": 28,
+    "nombre": "carlos rodríguez 28",
+    "email": " user28@mail.com ",
+    "fecha_nacimiento": "1978-10-12",
+    "region": "Ote",
+    "fecha_registro": "2022-07-25",
+    "preferencias": [
+      "Juguete",
+      "Electrónico",
+      "Limpieza"
+    ]
+  },
+  {
+    "customer_id": 29,
+    "nombre": "Juan Martínez 29",
+    "email": "user29@mail.com",
+    "fecha_nacimiento": "1990-10-18",
+    "region": "Ote",
+    "fecha_registro": "2023-04-08",
+    "preferencias": [
+      "Lácteo",
+      "Hogar",
+      "Electrónico"
+    ]
+  },
+  {
+    "customer_id": 30,
+    "nombre": "LUIS GÓMEZ 30",
+    "email": "user30@mail.com",
+    "fecha_nacimiento": "29/03/1977",
+    "region": "Centro",
+    "fecha_registro": "2022-03-07",
+    "preferencias": []
+  },
+  {
+    "customer_id": 31,
+    "nombre": "laura sánchez 31",
+    "email": "user31@mail.com",
+    "fecha_nacimiento": "1956-11-20",
+    "region": "Occidente",
+    "fecha_registro": "2022-03-14",
+    "preferencias": [
+      "Juguete",
+      "Limpieza",
+      "Lácteo"
+    ]
+  },
+  {
+    "customer_id": 32,
+    "nombre": "Ana Pérez 32",
+    "email": " user32@mail.com ",
+    "fecha_nacimiento": "1975-07-16",
+    "region": "C",
+    "fecha_registro": "2022-03-14",
+    "preferencias": [
+      "Alimento"
+    ]
+  },
+  {
+    "customer_id": 33,
+    "nombre": "JORGE RAMÍREZ 33",
+    "email": "user33@mail.com",
+    "fecha_nacimiento": "1976-05-08",
+    "region": "Centro",
+    "fecha_registro": "2023-07-07",
+    "preferencias": [
+      "Lácteo",
+      "Electrónico"
+    ]
+  },
+  {
+    "customer_id": 34,
+    "nombre": "carlos rodríguez 34",
+    "email": "user34@mail.com",
+    "fecha_nacimiento": "1997-05-28",
+    "region": "Oriente",
+    "fecha_registro": "2022-07-14",
+    "preferencias": [
+      "Electrónico"
+    ]
+  },
+  {
+    "customer_id": 35,
+    "nombre": "Luis Gómez 35",
+    "email": "user35@mail.com",
+    "fecha_nacimiento": "12/09/1963",
+    "region": "Oriente",
+    "fecha_registro": "2023-04-24",
+    "preferencias": [
+      "Electrónico",
+      "Hogar",
+      "Lácteo"
+    ]
+  },
+  {
+    "customer_id": 36,
+    "nombre": "ANA PÉREZ 36",
+    "email": " user36@mail.com ",
+    "fecha_nacimiento": "1963-10-30",
+    "region": "Occidente",
+    "fecha_registro": "2023-02-17",
+    "preferencias": []
+  },
+  {
+    "customer_id": 37,
+    "nombre": "laura sánchez 37",
+    "email": "user37@mail.com",
+    "fecha_nacimiento": "1964-10-20",
+    "region": "Centro",
+    "fecha_registro": "2023-07-04",
+    "preferencias": [
+      "Limpieza"
+    ]
+  },
+  {
+    "customer_id": 38,
+    "nombre": "Sofia Torres 38",
+    "email": "user38@mail.com",
+    "fecha_nacimiento": "1967-07-30",
+    "region": "oriente",
+    "fecha_registro": "2022-09-13",
+    "preferencias": [
+      "Limpieza",
+      "Hogar"
+    ]
+  },
+  {
+    "customer_id": 39,
+    "nombre": "LUIS GÓMEZ 39",
+    "email": "user39@mail.com",
+    "fecha_nacimiento": "1994-10-03",
+    "region": "occidente",
+    "fecha_registro": "2022-08-31",
+    "preferencias": [
+      "Alimento",
+      "Lácteo",
+      "Juguete"
+    ]
+  },
+  {
+    "customer_id": 40,
+    "nombre": "carlos rodríguez 40",
+    "email": " user40@mail.com ",
+    "fecha_nacimiento": "18/06/1991",
+    "region": "Oriente",
+    "fecha_registro": "2022-03-02",
+    "preferencias": [
+      "Electrónico",
+      "Limpieza"
+    ]
+  },
+  {
+    "customer_id": 41,
+    "nombre": "Carlos Rodríguez 41",
+    "email": "user41@mail.com",
+    "fecha_nacimiento": "1988-12-31",
+    "region": "centro",
+    "fecha_registro": "2023-04-11",
+    "preferencias": [
+      "Electrónico"
+    ]
+  },
+  {
+    "customer_id": 42,
+    "nombre": "JUAN MARTÍNEZ 42",
+    "email": "user42@mail.com",
+    "fecha_nacimiento": "1992-12-13",
+    "region": "Ote",
+    "fecha_registro": "2023-11-09",
+    "preferencias": []
+  },
+  {
+    "customer_id": 43,
+    "nombre": "sofia torres 43",
+    "email": "user43@mail.com",
+    "fecha_nacimiento": "1968-11-20",
+    "region": "Centro",
+    "fecha_registro": "2022-03-01",
+    "preferencias": [
+      "Hogar"
+    ]
+  },
+  {
+    "customer_id": 44,
+    "nombre": "Elena Díaz 44",
+    "email": " user44@mail.com ",
+    "fecha_nacimiento": "2003-08-23",
+    "region": "C",
+    "fecha_registro": "2022-02-28",
+    "preferencias": [
+      "Lácteo"
+    ]
+  },
+  {
+    "customer_id": 45,
+    "nombre": "ANA PÉREZ 45",
+    "email": "user45@mail.com",
+    "fecha_nacimiento": "10/10/1997",
+    "region": "Ote",
+    "fecha_registro": "2022-03-24",
+    "preferencias": [
+      "Juguete",
+      "Limpieza",
+      "Alimento"
+    ]
+  },
+  {
+    "customer_id": 46,
+    "nombre": "carlos rodríguez 46",
+    "email": "user46@mail.com",
+    "fecha_nacimiento": "1961-02-23",
+    "region": "occidente",
+    "fecha_registro": "2023-08-07",
+    "preferencias": [
+      "Alimento",
+      "Limpieza",
+      "Electrónico"
+    ]
+  },
+  {
+    "customer_id": 47,
+    "nombre": "María López 47",
+    "email": "user47@mail.com",
+    "fecha_nacimiento": "1958-07-26",
+    "region": "centro",
+    "fecha_registro": "2022-07-29",
+    "preferencias": [
+      "Alimento",
+      "Electrónico",
+      "Hogar"
+    ]
+  },
+  {
+    "customer_id": 48,
+    "nombre": "LAURA SÁNCHEZ 48",
+    "email": " user48@mail.com ",
+    "fecha_nacimiento": "1976-05-31",
+    "region": "centro",
+    "fecha_registro": "2023-02-10",
+    "preferencias": []
+  },
+  {
+    "customer_id": 49,
+    "nombre": "carlos rodríguez 49",
+    "email": "user49@mail.com",
+    "fecha_nacimiento": "1981-11-30",
+    "region": "Occidente",
+    "fecha_registro": "2023-04-15",
+    "preferencias": [
+      "Hogar",
+      "Alimento"
+    ]
+  },
+  {
+    "customer_id": 50,
+    "nombre": "Elena Díaz 50",
+    "email": "user50@mail.com",
+    "fecha_nacimiento": "21/12/1963",
+    "region": "Centro",
+    "fecha_registro": "2023-06-03",
+    "preferencias": [
+      "Juguete"
+    ]
+  },
+  {
+    "customer_id": 51,
+    "nombre": "JUAN MARTÍNEZ 51",
+    "email": "user51@mail.com",
+    "fecha_nacimiento": "1966-11-19",
+    "region": "C",
+    "fecha_registro": "2022-10-19",
+    "preferencias": [
+      "Alimento",
+      "Limpieza"
+    ]
+  },
+  {
+    "customer_id": 52,
+    "nombre": "carlos rodríguez 52",
+    "email": " user52@mail.com ",
+    "fecha_nacimiento": "1994-04-24",
+    "region": "Ote",
+    "fecha_registro": "2022-11-03",
+    "preferencias": [
+      "Lácteo",
+      "Hogar",
+      "Alimento"
+    ]
+  },
+  {
+    "customer_id": 53,
+    "nombre": "Luis Gómez 53",
+    "email": "user53@mail.com",
+    "fecha_nacimiento": "1967-01-18",
+    "region": "Ote",
+    "fecha_registro": "2022-06-09",
+    "preferencias": [
+      "Alimento",
+      "Lácteo"
+    ]
+  },
+  {
+    "customer_id": 54,
+    "nombre": "JUAN MARTÍNEZ 54",
+    "email": "user54@mail.com",
+    "fecha_nacimiento": "1980-04-11",
+    "region": "Centro",
+    "fecha_registro": "2022-12-18",
+    "preferencias": []
+  },
+  {
+    "customer_id": 55,
+    "nombre": "maría lópez 55",
+    "email": "user55@mail.com",
+    "fecha_nacimiento": "07/09/1978",
+    "region": "occidente",
+    "fecha_registro": "2023-10-12",
+    "preferencias": [
+      "Electrónico",
+      "Hogar",
+      "Alimento"
+    ]
+  },
+  {
+    "customer_id": 56,
+    "nombre": "Diego Fernández 56",
+    "email": " user56@mail.com ",
+    "fecha_nacimiento": "1979-10-28",
+    "region": "C",
+    "fecha_registro": "2022-05-14",
+    "preferencias": [
+      "Alimento"
+    ]
+  },
+  {
+    "customer_id": 57,
+    "nombre": "JUAN MARTÍNEZ 57",
+    "email": "user57@mail.com",
+    "fecha_nacimiento": "1969-06-30",
+    "region": "Ote",
+    "fecha_registro": "2022-01-10",
+    "preferencias": [
+      "Electrónico",
+      "Juguete",
+      "Lácteo"
+    ]
+  },
+  {
+    "customer_id": 58,
+    "nombre": "luis gómez 58",
+    "email": "user58@mail.com",
+    "fecha_nacimiento": "1961-10-01",
+    "region": "C",
+    "fecha_registro": "2023-08-20",
+    "preferencias": [
+      "Limpieza",
+      "Juguete",
+      "Alimento"
+    ]
+  },
+  {
+    "customer_id": 59,
+    "nombre": "Jorge Ramírez 59",
+    "email": "user59@mail.com",
+    "fecha_nacimiento": "1968-04-14",
+    "region": "centro",
+    "fecha_registro": "2023-01-09",
+    "preferencias": [
+      "Limpieza",
+      "Alimento"
+    ]
+  },
+  {
+    "customer_id": 60,
+    "nombre": "ANA PÉREZ 60",
+    "email": " user60@mail.com ",
+    "fecha_nacimiento": "06/02/1987",
+    "region": "Centro",
+    "fecha_registro": "2023-11-30",
+    "preferencias": []
+  },
+  {
+    "customer_id": 61,
+    "nombre": "maría lópez 61",
+    "email": "user61@mail.com",
+    "fecha_nacimiento": "1964-03-22",
+    "region": "Occ",
+    "fecha_registro": "2022-08-31",
+    "preferencias": [
+      "Juguete",
+      "Electrónico"
+    ]
+  },
+  {
+    "customer_id": 62,
+    "nombre": "Carlos Rodríguez 62",
+    "email": "user62@mail.com",
+    "fecha_nacimiento": "1970-11-19",
+    "region": "C",
+    "fecha_registro": "2023-02-26",
+    "preferencias": [
+      "Alimento",
+      "Limpieza"
+    ]
+  },
+  {
+    "customer_id": 63,
+    "nombre": "MARÍA LÓPEZ 63",
+    "email": "user63@mail.com",
+    "fecha_nacimiento": "1978-12-08",
+    "region": "occidente",
+    "fecha_registro": "2023-01-27",
+    "preferencias": [
+      "Lácteo"
+    ]
+  },
+  {
+    "customer_id": 64,
+    "nombre": "ana pérez 64",
+    "email": " user64@mail.com ",
+    "fecha_nacimiento": "1997-03-24",
+    "region": "oriente",
+    "fecha_registro": "2022-12-25",
+    "preferencias": [
+      "Limpieza"
+    ]
+  },
+  {
+    "customer_id": 65,
+    "nombre": "Juan Martínez 65",
+    "email": "user65@mail.com",
+    "fecha_nacimiento": "02/06/1975",
+    "region": "Centro",
+    "fecha_registro": "2023-02-13",
+    "preferencias": [
+      "Alimento"
+    ]
+  },
+  {
+    "customer_id": 66,
+    "nombre": "LAURA SÁNCHEZ 66",
+    "email": "user66@mail.com",
+    "fecha_nacimiento": "1979-12-30",
+    "region": "occidente",
+    "fecha_registro": "2022-10-13",
+    "preferencias": []
+  },
+  {
+    "customer_id": 67,
+    "nombre": "laura sánchez 67",
+    "email": "user67@mail.com",
+    "fecha_nacimiento": "2000-09-13",
+    "region": "C",
+    "fecha_registro": "2022-01-29",
+    "preferencias": [
+      "Lácteo",
+      "Juguete"
+    ]
+  },
+  {
+    "customer_id": 68,
+    "nombre": "Luis Gómez 68",
+    "email": " user68@mail.com ",
+    "fecha_nacimiento": "1978-06-08",
+    "region": "centro",
+    "fecha_registro": "2022-02-09",
+    "preferencias": [
+      "Juguete"
+    ]
+  },
+  {
+    "customer_id": 69,
+    "nombre": "LUIS GÓMEZ 69",
+    "email": "user69@mail.com",
+    "fecha_nacimiento": "1993-12-26",
+    "region": "Oriente",
+    "fecha_registro": "2023-09-13",
+    "preferencias": [
+      "Lácteo",
+      "Hogar"
+    ]
+  },
+  {
+    "customer_id": 70,
+    "nombre": "jorge ramírez 70",
+    "email": "user70@mail.com",
+    "fecha_nacimiento": "17/05/1965",
+    "region": "centro",
+    "fecha_registro": "2022-02-15",
+    "preferencias": [
+      "Juguete",
+      "Limpieza"
+    ]
+  },
+  {
+    "customer_id": 71,
+    "nombre": "Diego Fernández 71",
+    "email": "user71@mail.com",
+    "fecha_nacimiento": "1955-02-25",
+    "region": "Oriente",
+    "fecha_registro": "2022-03-13",
+    "preferencias": [
+      "Juguete",
+      "Limpieza",
+      "Hogar"
+    ]
+  },
+  {
+    "customer_id": 72,
+    "nombre": "LAURA SÁNCHEZ 72",
+    "email": " user72@mail.com ",
+    "fecha_nacimiento": "1983-03-01",
+    "region": "occidente",
+    "fecha_registro": "2022-11-04",
+    "preferencias": []
+  },
+  {
+    "customer_id": 73,
+    "nombre": "jorge ramírez 73",
+    "email": "user73@mail.com",
+    "fecha_nacimiento": "1982-09-30",
+    "region": "centro",
+    "fecha_registro": "2023-07-22",
+    "preferencias": [
+      "Electrónico",
+      "Hogar",
+      "Lácteo"
+    ]
+  },
+  {
+    "customer_id": 74,
+    "nombre": "Carlos Rodríguez 74",
+    "email": "user74@mail.com",
+    "fecha_nacimiento": "1972-03-18",
+    "region": "Occ",
+    "fecha_registro": "2023-09-23",
+    "preferencias": [
+      "Lácteo",
+      "Electrónico"
+    ]
+  },
+  {
+    "customer_id": 75,
+    "nombre": "ELENA DÍAZ 75",
+    "email": "user75@mail.com",
+    "fecha_nacimiento": "31/12/1981",
+    "region": "centro",
+    "fecha_registro": "2022-10-21",
+    "preferencias": [
+      "Juguete",
+      "Alimento"
+    ]
+  },
+  {
+    "customer_id": 76,
+    "nombre": "maría lópez 76",
+    "email": " user76@mail.com ",
+    "fecha_nacimiento": "1993-07-26",
+    "region": "oriente",
+    "fecha_registro": "2023-03-29",
+    "preferencias": [
+      "Juguete",
+      "Hogar",
+      "Electrónico"
+    ]
+  },
+  {
+    "customer_id": 77,
+    "nombre": "María López 77",
+    "email": "user77@mail.com",
+    "fecha_nacimiento": "2000-11-10",
+    "region": "occidente",
+    "fecha_registro": "2022-10-18",
+    "preferencias": [
+      "Lácteo",
+      "Limpieza"
+    ]
+  },
+  {
+    "customer_id": 78,
+    "nombre": "JORGE RAMÍREZ 78",
+    "email": "user78@mail.com",
+    "fecha_nacimiento": "1985-01-26",
+    "region": "occidente",
+    "fecha_registro": "2022-08-29",
+    "preferencias": []
+  },
+  {
+    "customer_id": 79,
+    "nombre": "juan martínez 79",
+    "email": "user79@mail.com",
+    "fecha_nacimiento": "1975-02-26",
+    "region": "Occidente",
+    "fecha_registro": "2022-02-17",
+    "preferencias": [
+      "Limpieza"
+    ]
+  },
+  {
+    "customer_id": 80,
+    "nombre": "María López 80",
+    "email": " user80@mail.com ",
+    "fecha_nacimiento": "17/08/1997",
+    "region": "Centro",
+    "fecha_registro": "2023-01-29",
+    "preferencias": [
+      "Alimento",
+      "Electrónico",
+      "Juguete"
+    ]
+  },
+  {
+    "customer_id": 81,
+    "nombre": "SOFIA TORRES 81",
+    "email": "user81@mail.com",
+    "fecha_nacimiento": "1990-11-08",
+    "region": "Occidente",
+    "fecha_registro": "2022-04-20",
+    "preferencias": [
+      "Limpieza"
+    ]
+  },
+  {
+    "customer_id": 82,
+    "nombre": "diego fernández 82",
+    "email": "user82@mail.com",
+    "fecha_nacimiento": "1974-08-19",
+    "region": "Ote",
+    "fecha_registro": "2023-04-21",
+    "preferencias": [
+      "Lácteo"
+    ]
+  },
+  {
+    "customer_id": 83,
+    "nombre": "Ana Pérez 83",
+    "email": "user83@mail.com",
+    "fecha_nacimiento": "1977-05-10",
+    "region": "Occ",
+    "fecha_registro": "2023-04-21",
+    "preferencias": [
+      "Electrónico"
+    ]
+  },
+  {
+    "customer_id": 84,
+    "nombre": "JORGE RAMÍREZ 84",
+    "email": " user84@mail.com ",
+    "fecha_nacimiento": "1983-06-20",
+    "region": "oriente",
+    "fecha_registro": "2023-09-20",
+    "preferencias": []
+  },
+  {
+    "customer_id": 85,
+    "nombre": "jorge ramírez 85",
+    "email": "user85@mail.com",
+    "fecha_nacimiento": "14/04/1993",
+    "region": "oriente",
+    "fecha_registro": "2022-09-23",
+    "preferencias": [
+      "Electrónico",
+      "Limpieza",
+      "Lácteo"
+    ]
+  },
+  {
+    "customer_id": 86,
+    "nombre": "María López 86",
+    "email": "user86@mail.com",
+    "fecha_nacimiento": "1979-11-17",
+    "region": "oriente",
+    "fecha_registro": "2022-03-21",
+    "preferencias": [
+      "Electrónico",
+      "Limpieza",
+      "Hogar"
+    ]
+  },
+  {
+    "customer_id": 87,
+    "nombre": "JUAN MARTÍNEZ 87",
+    "email": "user87@mail.com",
+    "fecha_nacimiento": "1976-01-14",
+    "region": "Ote",
+    "fecha_registro": "2022-03-24",
+    "preferencias": [
+      "Hogar",
+      "Lácteo"
+    ]
+  },
+  {
+    "customer_id": 88,
+    "nombre": "carlos rodríguez 88",
+    "email": " user88@mail.com ",
+    "fecha_nacimiento": "1968-07-13",
+    "region": "Occ",
+    "fecha_registro": "2022-08-08",
+    "preferencias": [
+      "Electrónico"
+    ]
+  },
+  {
+    "customer_id": 89,
+    "nombre": "Luis Gómez 89",
+    "email": "user89@mail.com",
+    "fecha_nacimiento": "1992-03-21",
+    "region": "oriente",
+    "fecha_registro": "2023-03-02",
+    "preferencias": [
+      "Hogar",
+      "Juguete"
+    ]
+  },
+  {
+    "customer_id": 90,
+    "nombre": "ANA PÉREZ 90",
+    "email": "user90@mail.com",
+    "fecha_nacimiento": "22/07/1973",
+    "region": "Oriente",
+    "fecha_registro": "2023-02-03",
+    "preferencias": []
+  },
+  {
+    "customer_id": 91,
+    "nombre": "elena díaz 91",
+    "email": "user91@mail.com",
+    "fecha_nacimiento": "1956-10-02",
+    "region": "C",
+    "fecha_registro": "2022-11-02",
+    "preferencias": [
+      "Electrónico",
+      "Lácteo",
+      "Alimento"
+    ]
+  },
+  {
+    "customer_id": 92,
+    "nombre": "Diego Fernández 92",
+    "email": " user92@mail.com ",
+    "fecha_nacimiento": "1992-08-04",
+    "region": "oriente",
+    "fecha_registro": "2022-08-13",
+    "preferencias": [
+      "Lácteo",
+      "Juguete",
+      "Limpieza"
+    ]
+  },
+  {
+    "customer_id": 93,
+    "nombre": "JUAN MARTÍNEZ 93",
+    "email": "user93@mail.com",
+    "fecha_nacimiento": "1994-02-06",
+    "region": "C",
+    "fecha_registro": "2023-11-16",
+    "preferencias": [
+      "Alimento",
+      "Electrónico"
+    ]
+  },
+  {
+    "customer_id": 94,
+    "nombre": "diego fernández 94",
+    "email": "user94@mail.com",
+    "fecha_nacimiento": "1969-10-22",
+    "region": "Ote",
+    "fecha_registro": "2022-01-28",
+    "preferencias": [
+      "Limpieza",
+      "Juguete"
+    ]
+  },
+  {
+    "customer_id": 95,
+    "nombre": "Diego Fernández 95",
+    "email": "user95@mail.com",
+    "fecha_nacimiento": "07/06/1957",
+    "region": "Oriente",
+    "fecha_registro": "2022-05-19",
+    "preferencias": [
+      "Lácteo"
+    ]
+  },
+  {
+    "customer_id": 96,
+    "nombre": "SOFIA TORRES 96",
+    "email": " user96@mail.com ",
+    "fecha_nacimiento": "1971-04-21",
+    "region": "Occidente",
+    "fecha_registro": "2022-09-24",
+    "preferencias": []
+  },
+  {
+    "customer_id": 97,
+    "nombre": "diego fernández 97",
+    "email": "user97@mail.com",
+    "fecha_nacimiento": "1984-05-14",
+    "region": "C",
+    "fecha_registro": "2022-12-12",
+    "preferencias": [
+      "Electrónico"
+    ]
+  },
+  {
+    "customer_id": 98,
+    "nombre": "Diego Fernández 98",
+    "email": "user98@mail.com",
+    "fecha_nacimiento": "1979-12-18",
+    "region": "oriente",
+    "fecha_registro": "2022-01-20",
+    "preferencias": [
+      "Hogar",
+      "Alimento"
+    ]
+  },
+  {
+    "customer_id": 99,
+    "nombre": "JORGE RAMÍREZ 99",
+    "email": "user99@mail.com",
+    "fecha_nacimiento": "1959-09-03",
+    "region": "Occidente",
+    "fecha_registro": "2022-02-01",
+    "preferencias": [
+      "Limpieza",
+      "Alimento"
+    ]
+  },
+  {
+    "customer_id": 100,
+    "nombre": "maría lópez 100",
+    "email": " user100@mail.com ",
+    "fecha_nacimiento": "19/11/1972",
+    "region": "Occ",
+    "fecha_registro": "2022-09-02",
+    "preferencias": [
+      "Juguete"
+    ]
+  },
+  {
+    "customer_id": 101,
+    "nombre": "Carlos Rodríguez 101",
+    "email": "user101@mail.com",
+    "fecha_nacimiento": "1997-06-26",
+    "region": "oriente",
+    "fecha_registro": "2022-09-20",
+    "preferencias": [
+      "Alimento",
+      "Juguete",
+      "Limpieza"
+    ]
+  },
+  {
+    "customer_id": 102,
+    "nombre": "LAURA SÁNCHEZ 102",
+    "email": "user102@mail.com",
+    "fecha_nacimiento": "1970-01-20",
+    "region": "occidente",
+    "fecha_registro": "2022-06-17",
+    "preferencias": []
+  },
+  {
+    "customer_id": 103,
+    "nombre": "juan martínez 103",
+    "email": "user103@mail.com",
+    "fecha_nacimiento": "1964-09-12",
+    "region": "Oriente",
+    "fecha_registro": "2022-07-23",
+    "preferencias": [
+      "Alimento",
+      "Hogar",
+      "Electrónico"
+    ]
+  },
+  {
+    "customer_id": 104,
+    "nombre": "Luis Gómez 104",
+    "email": " user104@mail.com ",
+    "fecha_nacimiento": "1976-10-14",
+    "region": "centro",
+    "fecha_registro": "2023-12-02",
+    "preferencias": [
+      "Lácteo"
+    ]
+  },
+  {
+    "customer_id": 105,
+    "nombre": "ELENA DÍAZ 105",
+    "email": "user105@mail.com",
+    "fecha_nacimiento": "10/11/1965",
+    "region": "C",
+    "fecha_registro": "2022-03-12",
+    "preferencias": [
+      "Alimento",
+      "Hogar",
+      "Electrónico"
+    ]
+  },
+  {
+    "customer_id": 106,
+    "nombre": "jorge ramírez 106",
+    "email": "user106@mail.com",
+    "fecha_nacimiento": "1985-08-12",
+    "region": "oriente",
+    "fecha_registro": "2022-04-19",
+    "preferencias": [
+      "Electrónico"
+    ]
+  },
+  {
+    "customer_id": 107,
+    "nombre": "Diego Fernández 107",
+    "email": "user107@mail.com",
+    "fecha_nacimiento": "1987-06-30",
+    "region": "Occ",
+    "fecha_registro": "2023-06-19",
+    "preferencias": [
+      "Electrónico",
+      "Limpieza",
+      "Lácteo"
+    ]
+  },
+  {
+    "customer_id": 108,
+    "nombre": "JUAN MARTÍNEZ 108",
+    "email": " user108@mail.com ",
+    "fecha_nacimiento": "2003-04-13",
+    "region": "oriente",
+    "fecha_registro": "2023-04-22",
+    "preferencias": []
+  },
+  {
+    "customer_id": 109,
+    "nombre": "diego fernández 109",
+    "email": "user109@mail.com",
+    "fecha_nacimiento": "1979-01-29",
+    "region": "centro",
+    "fecha_registro": "2023-04-07",
+    "preferencias": [
+      "Limpieza",
+      "Alimento"
+    ]
+  },
+  {
+    "customer_id": 110,
+    "nombre": "María López 110",
+    "email": "user110@mail.com",
+    "fecha_nacimiento": "09/09/1996",
+    "region": "Occidente",
+    "fecha_registro": "2023-05-22",
+    "preferencias": [
+      "Juguete",
+      "Electrónico",
+      "Hogar"
+    ]
+  },
+  {
+    "customer_id": 111,
+    "nombre": "LAURA SÁNCHEZ 111",
+    "email": "user111@mail.com",
+    "fecha_nacimiento": "1971-04-25",
+    "region": "centro",
+    "fecha_registro": "2022-12-15",
+    "preferencias": [
+      "Limpieza",
+      "Hogar"
+    ]
+  },
+  {
+    "customer_id": 112,
+    "nombre": "juan martínez 112",
+    "email": " user112@mail.com ",
+    "fecha_nacimiento": "1979-10-14",
+    "region": "occidente",
+    "fecha_registro": "2022-09-05",
+    "preferencias": [
+      "Alimento",
+      "Juguete",
+      "Limpieza"
+    ]
+  },
+  {
+    "customer_id": 113,
+    "nombre": "Diego Fernández 113",
+    "email": "user113@mail.com",
+    "fecha_nacimiento": "1998-10-31",
+    "region": "oriente",
+    "fecha_registro": "2022-01-18",
+    "preferencias": [
+      "Limpieza",
+      "Electrónico",
+      "Juguete"
+    ]
+  },
+  {
+    "customer_id": 114,
+    "nombre": "LUIS GÓMEZ 114",
+    "email": "user114@mail.com",
+    "fecha_nacimiento": "1981-05-25",
+    "region": "Centro",
+    "fecha_registro": "2023-02-19",
+    "preferencias": []
+  },
+  {
+    "customer_id": 115,
+    "nombre": "maría lópez 115",
+    "email": "user115@mail.com",
+    "fecha_nacimiento": "21/06/1982",
+    "region": "Ote",
+    "fecha_registro": "2023-06-28",
+    "preferencias": [
+      "Juguete",
+      "Hogar",
+      "Electrónico"
+    ]
+  },
+  {
+    "customer_id": 116,
+    "nombre": "Laura Sánchez 116",
+    "email": " user116@mail.com ",
+    "fecha_nacimiento": "1993-03-04",
+    "region": "oriente",
+    "fecha_registro": "2022-10-05",
+    "preferencias": [
+      "Juguete",
+      "Hogar",
+      "Lácteo"
+    ]
+  },
+  {
+    "customer_id": 117,
+    "nombre": "JUAN MARTÍNEZ 117",
+    "email": "user117@mail.com",
+    "fecha_nacimiento": "1977-07-21",
+    "region": "Centro",
+    "fecha_registro": "2022-11-20",
+    "preferencias": [
+      "Alimento"
+    ]
+  },
+  {
+    "customer_id": 118,
+    "nombre": "luis gómez 118",
+    "email": "user118@mail.com",
+    "fecha_nacimiento": "2003-01-28",
+    "region": "oriente",
+    "fecha_registro": "2022-10-11",
+    "preferencias": [
+      "Limpieza",
+      "Lácteo",
+      "Juguete"
+    ]
+  },
+  {
+    "customer_id": 119,
+    "nombre": "Elena Díaz 119",
+    "email": "user119@mail.com",
+    "fecha_nacimiento": "2002-01-25",
+    "region": "centro",
+    "fecha_registro": "2022-08-21",
+    "preferencias": [
+      "Hogar",
+      "Alimento",
+      "Limpieza"
+    ]
+  },
+  {
+    "customer_id": 120,
+    "nombre": "LAURA SÁNCHEZ 120",
+    "email": " user120@mail.com ",
+    "fecha_nacimiento": "05/02/1971",
+    "region": "centro",
+    "fecha_registro": "2022-01-15",
+    "preferencias": []
+  },
+  {
+    "customer_id": 121,
+    "nombre": "jorge ramírez 121",
+    "email": "user121@mail.com",
+    "fecha_nacimiento": "1966-05-10",
+    "region": "Ote",
+    "fecha_registro": "2022-10-27",
+    "preferencias": [
+      "Alimento",
+      "Lácteo"
+    ]
+  },
+  {
+    "customer_id": 122,
+    "nombre": "Carlos Rodríguez 122",
+    "email": "user122@mail.com",
+    "fecha_nacimiento": "1999-01-15",
+    "region": "centro",
+    "fecha_registro": "2023-04-26",
+    "preferencias": [
+      "Alimento"
+    ]
+  },
+  {
+    "customer_id": 123,
+    "nombre": "SOFIA TORRES 123",
+    "email": "user123@mail.com",
+    "fecha_nacimiento": "1994-07-08",
+    "region": "centro",
+    "fecha_registro": "2023-05-05",
+    "preferencias": [
+      "Limpieza",
+      "Alimento"
+    ]
+  },
+  {
+    "customer_id": 124,
+    "nombre": "luis gómez 124",
+    "email": " user124@mail.com ",
+    "fecha_nacimiento": "1960-11-11",
+    "region": "Occidente",
+    "fecha_registro": "2022-06-05",
+    "preferencias": [
+      "Electrónico",
+      "Alimento"
+    ]
+  },
+  {
+    "customer_id": 125,
+    "nombre": "Carlos Rodríguez 125",
+    "email": "user125@mail.com",
+    "fecha_nacimiento": "05/04/1982",
+    "region": "occidente",
+    "fecha_registro": "2023-07-26",
+    "preferencias": [
+      "Limpieza"
+    ]
+  },
+  {
+    "customer_id": 126,
+    "nombre": "DIEGO FERNÁNDEZ 126",
+    "email": "user126@mail.com",
+    "fecha_nacimiento": "1975-04-01",
+    "region": "Ote",
+    "fecha_registro": "2023-01-25",
+    "preferencias": []
+  },
+  {
+    "customer_id": 127,
+    "nombre": "sofia torres 127",
+    "email": "user127@mail.com",
+    "fecha_nacimiento": "1994-09-20",
+    "region": "centro",
+    "fecha_registro": "2023-08-06",
+    "preferencias": [
+      "Juguete",
+      "Electrónico"
+    ]
+  },
+  {
+    "customer_id": 128,
+    "nombre": "Elena Díaz 128",
+    "email": " user128@mail.com ",
+    "fecha_nacimiento": "1960-05-27",
+    "region": "Centro",
+    "fecha_registro": "2022-09-28",
+    "preferencias": [
+      "Lácteo",
+      "Alimento",
+      "Limpieza"
+    ]
+  },
+  {
+    "customer_id": 129,
+    "nombre": "LUIS GÓMEZ 129",
+    "email": "user129@mail.com",
+    "fecha_nacimiento": "1969-02-02",
+    "region": "Ote",
+    "fecha_registro": "2022-03-18",
+    "preferencias": [
+      "Limpieza"
+    ]
+  },
+  {
+    "customer_id": 130,
+    "nombre": "carlos rodríguez 130",
+    "email": "user130@mail.com",
+    "fecha_nacimiento": "29/03/1955",
+    "region": "oriente",
+    "fecha_registro": "2022-10-26",
+    "preferencias": [
+      "Electrónico",
+      "Juguete"
+    ]
+  },
+  {
+    "customer_id": 131,
+    "nombre": "Ana Pérez 131",
+    "email": "user131@mail.com",
+    "fecha_nacimiento": "1975-10-08",
+    "region": "oriente",
+    "fecha_registro": "2022-03-14",
+    "preferencias": [
+      "Lácteo",
+      "Hogar"
+    ]
+  },
+  {
+    "customer_id": 132,
+    "nombre": "MARÍA LÓPEZ 132",
+    "email": " user132@mail.com ",
+    "fecha_nacimiento": "1978-09-25",
+    "region": "Centro",
+    "fecha_registro": "2023-03-12",
+    "preferencias": []
+  },
+  {
+    "customer_id": 133,
+    "nombre": "luis gómez 133",
+    "email": "user133@mail.com",
+    "fecha_nacimiento": "2003-11-09",
+    "region": "Occ",
+    "fecha_registro": "2022-09-30",
+    "preferencias": [
+      "Lácteo"
+    ]
+  },
+  {
+    "customer_id": 134,
+    "nombre": "Carlos Rodríguez 134",
+    "email": "user134@mail.com",
+    "fecha_nacimiento": "1961-05-28",
+    "region": "centro",
+    "fecha_registro": "2023-09-02",
+    "preferencias": [
+      "Limpieza"
+    ]
+  },
+  {
+    "customer_id": 135,
+    "nombre": "ELENA DÍAZ 135",
+    "email": "user135@mail.com",
+    "fecha_nacimiento": "22/11/1980",
+    "region": "centro",
+    "fecha_registro": "2023-02-17",
+    "preferencias": [
+      "Alimento",
+      "Electrónico"
+    ]
+  },
+  {
+    "customer_id": 136,
+    "nombre": "juan martínez 136",
+    "email": " user136@mail.com ",
+    "fecha_nacimiento": "1999-11-25",
+    "region": "Occidente",
+    "fecha_registro": "2023-03-19",
+    "preferencias": [
+      "Electrónico",
+      "Lácteo",
+      "Alimento"
+    ]
+  },
+  {
+    "customer_id": 137,
+    "nombre": "Laura Sánchez 137",
+    "email": "user137@mail.com",
+    "fecha_nacimiento": "1977-06-18",
+    "region": "Centro",
+    "fecha_registro": "2023-11-22",
+    "preferencias": [
+      "Alimento"
+    ]
+  },
+  {
+    "customer_id": 138,
+    "nombre": "ELENA DÍAZ 138",
+    "email": "user138@mail.com",
+    "fecha_nacimiento": "1956-11-10",
+    "region": "centro",
+    "fecha_registro": "2023-08-14",
+    "preferencias": []
+  },
+  {
+    "customer_id": 139,
+    "nombre": "ana pérez 139",
+    "email": "user139@mail.com",
+    "fecha_nacimiento": "1970-09-19",
+    "region": "centro",
+    "fecha_registro": "2022-07-05",
+    "preferencias": [
+      "Juguete",
+      "Electrónico"
+    ]
+  },
+  {
+    "customer_id": 140,
+    "nombre": "Elena Díaz 140",
+    "email": " user140@mail.com ",
+    "fecha_nacimiento": "08/02/1994",
+    "region": "C",
+    "fecha_registro": "2023-02-23",
+    "preferencias": [
+      "Electrónico",
+      "Alimento",
+      "Lácteo"
+    ]
+  },
+  {
+    "customer_id": 141,
+    "nombre": "LAURA SÁNCHEZ 141",
+    "email": "user141@mail.com",
+    "fecha_nacimiento": "1983-10-21",
+    "region": "Oriente",
+    "fecha_registro": "2023-05-23",
+    "preferencias": [
+      "Alimento",
+      "Limpieza",
+      "Hogar"
+    ]
+  },
+  {
+    "customer_id": 142,
+    "nombre": "juan martínez 142",
+    "email": "user142@mail.com",
+    "fecha_nacimiento": "1990-12-05",
+    "region": "C",
+    "fecha_registro": "2022-09-16",
+    "preferencias": [
+      "Alimento",
+      "Electrónico",
+      "Lácteo"
+    ]
+  },
+  {
+    "customer_id": 143,
+    "nombre": "Laura Sánchez 143",
+    "email": "user143@mail.com",
+    "fecha_nacimiento": "1965-05-26",
+    "region": "Ote",
+    "fecha_registro": "2023-04-19",
+    "preferencias": [
+      "Juguete",
+      "Alimento"
+    ]
+  },
+  {
+    "customer_id": 144,
+    "nombre": "DIEGO FERNÁNDEZ 144",
+    "email": " user144@mail.com ",
+    "fecha_nacimiento": "1959-11-12",
+    "region": "Centro",
+    "fecha_registro": "2023-06-15",
+    "preferencias": []
+  },
+  {
+    "customer_id": 145,
+    "nombre": "laura sánchez 145",
+    "email": "user145@mail.com",
+    "fecha_nacimiento": "21/09/1999",
+    "region": "centro",
+    "fecha_registro": "2023-07-17",
+    "preferencias": [
+      "Electrónico",
+      "Alimento",
+      "Limpieza"
+    ]
+  },
+  {
+    "customer_id": 146,
+    "nombre": "Carlos Rodríguez 146",
+    "email": "user146@mail.com",
+    "fecha_nacimiento": "1980-11-03",
+    "region": "occidente",
+    "fecha_registro": "2022-01-30",
+    "preferencias": [
+      "Lácteo",
+      "Electrónico"
+    ]
+  },
+  {
+    "customer_id": 147,
+    "nombre": "ELENA DÍAZ 147",
+    "email": "user147@mail.com",
+    "fecha_nacimiento": "1976-06-20",
+    "region": "Ote",
+    "fecha_registro": "2023-02-22",
+    "preferencias": [
+      "Limpieza",
+      "Hogar",
+      "Alimento"
+    ]
+  },
+  {
+    "customer_id": 148,
+    "nombre": "luis gómez 148",
+    "email": " user148@mail.com ",
+    "fecha_nacimiento": "1975-02-27",
+    "region": "occidente",
+    "fecha_registro": "2023-10-26",
+    "preferencias": [
+      "Electrónico"
+    ]
+  },
+  {
+    "customer_id": 149,
+    "nombre": "Carlos Rodríguez 149",
+    "email": "user149@mail.com",
+    "fecha_nacimiento": "1999-09-17",
+    "region": "Oriente",
+    "fecha_registro": "2023-05-10",
+    "preferencias": [
+      "Hogar",
+      "Juguete",
+      "Lácteo"
+    ]
+  },
+  {
+    "customer_id": 150,
+    "nombre": "SOFIA TORRES 150",
+    "email": "user150@mail.com",
+    "fecha_nacimiento": "12/11/1976",
+    "region": "oriente",
+    "fecha_registro": "2023-07-19",
+    "preferencias": []
+  },
+  {
+    "customer_id": 151,
+    "nombre": "carlos rodríguez 151",
+    "email": "user151@mail.com",
+    "fecha_nacimiento": "1989-05-31",
+    "region": "Ote",
+    "fecha_registro": "2022-05-20",
+    "preferencias": [
+      "Juguete"
+    ]
+  },
+  {
+    "customer_id": 152,
+    "nombre": "Luis Gómez 152",
+    "email": " user152@mail.com ",
+    "fecha_nacimiento": "1979-10-14",
+    "region": "centro",
+    "fecha_registro": "2022-01-03",
+    "preferencias": [
+      "Hogar",
+      "Juguete"
+    ]
+  },
+  {
+    "customer_id": 153,
+    "nombre": "JUAN MARTÍNEZ 153",
+    "email": "user153@mail.com",
+    "fecha_nacimiento": "1981-10-14",
+    "region": "oriente",
+    "fecha_registro": "2023-07-06",
+    "preferencias": [
+      "Juguete",
+      "Electrónico",
+      "Limpieza"
+    ]
+  },
+  {
+    "customer_id": 154,
+    "nombre": "sofia torres 154",
+    "email": "user154@mail.com",
+    "fecha_nacimiento": "1985-12-18",
+    "region": "Oriente",
+    "fecha_registro": "2023-04-12",
+    "preferencias": [
+      "Juguete",
+      "Lácteo"
+    ]
+  },
+  {
+    "customer_id": 155,
+    "nombre": "Laura Sánchez 155",
+    "email": "user155@mail.com",
+    "fecha_nacimiento": "04/12/1971",
+    "region": "Centro",
+    "fecha_registro": "2023-02-25",
+    "preferencias": [
+      "Limpieza",
+      "Juguete",
+      "Electrónico"
+    ]
+  },
+  {
+    "customer_id": 156,
+    "nombre": "ANA PÉREZ 156",
+    "email": " user156@mail.com ",
+    "fecha_nacimiento": "1983-07-19",
+    "region": "oriente",
+    "fecha_registro": "2023-01-26",
+    "preferencias": []
+  },
+  {
+    "customer_id": 157,
+    "nombre": "diego fernández 157",
+    "email": "user157@mail.com",
+    "fecha_nacimiento": "1968-08-24",
+    "region": "Ote",
+    "fecha_registro": "2023-08-28",
+    "preferencias": [
+      "Alimento",
+      "Limpieza"
+    ]
+  },
+  {
+    "customer_id": 158,
+    "nombre": "Laura Sánchez 158",
+    "email": "user158@mail.com",
+    "fecha_nacimiento": "1964-01-02",
+    "region": "oriente",
+    "fecha_registro": "2022-01-16",
+    "preferencias": [
+      "Alimento",
+      "Juguete"
+    ]
+  },
+  {
+    "customer_id": 159,
+    "nombre": "CARLOS RODRÍGUEZ 159",
+    "email": "user159@mail.com",
+    "fecha_nacimiento": "1991-10-13",
+    "region": "centro",
+    "fecha_registro": "2022-12-13",
+    "preferencias": [
+      "Limpieza",
+      "Alimento",
+      "Electrónico"
+    ]
+  },
+  {
+    "customer_id": 160,
+    "nombre": "elena díaz 160",
+    "email": " user160@mail.com ",
+    "fecha_nacimiento": "29/08/1990",
+    "region": "C",
+    "fecha_registro": "2023-10-04",
+    "preferencias": [
+      "Alimento",
+      "Hogar",
+      "Electrónico"
+    ]
+  },
+  {
+    "customer_id": 161,
+    "nombre": "Sofia Torres 161",
+    "email": "user161@mail.com",
+    "fecha_nacimiento": "2003-07-16",
+    "region": "occidente",
+    "fecha_registro": "2022-08-29",
+    "preferencias": [
+      "Juguete"
+    ]
+  },
+  {
+    "customer_id": 162,
+    "nombre": "JUAN MARTÍNEZ 162",
+    "email": "user162@mail.com",
+    "fecha_nacimiento": "1975-05-30",
+    "region": "occidente",
+    "fecha_registro": "2023-03-21",
+    "preferencias": []
+  },
+  {
+    "customer_id": 163,
+    "nombre": "luis gómez 163",
+    "email": "user163@mail.com",
+    "fecha_nacimiento": "1964-01-07",
+    "region": "Occidente",
+    "fecha_registro": "2022-02-17",
+    "preferencias": [
+      "Limpieza",
+      "Hogar"
+    ]
+  },
+  {
+    "customer_id": 164,
+    "nombre": "Laura Sánchez 164",
+    "email": " user164@mail.com ",
+    "fecha_nacimiento": "1960-01-13",
+    "region": "Oriente",
+    "fecha_registro": "2022-05-30",
+    "preferencias": [
+      "Hogar",
+      "Lácteo"
+    ]
+  },
+  {
+    "customer_id": 165,
+    "nombre": "MARÍA LÓPEZ 165",
+    "email": "user165@mail.com",
+    "fecha_nacimiento": "27/08/2002",
+    "region": "Occ",
+    "fecha_registro": "2022-06-29",
+    "preferencias": [
+      "Juguete",
+      "Limpieza"
+    ]
+  },
+  {
+    "customer_id": 166,
+    "nombre": "luis gómez 166",
+    "email": "user166@mail.com",
+    "fecha_nacimiento": "1989-04-27",
+    "region": "Occ",
+    "fecha_registro": "2022-08-26",
+    "preferencias": [
+      "Lácteo",
+      "Limpieza",
+      "Electrónico"
+    ]
+  },
+  {
+    "customer_id": 167,
+    "nombre": "Sofia Torres 167",
+    "email": "user167@mail.com",
+    "fecha_nacimiento": "1977-10-14",
+    "region": "oriente",
+    "fecha_registro": "2022-10-22",
+    "preferencias": [
+      "Hogar",
+      "Alimento"
+    ]
+  },
+  {
+    "customer_id": 168,
+    "nombre": "JORGE RAMÍREZ 168",
+    "email": " user168@mail.com ",
+    "fecha_nacimiento": "1969-03-04",
+    "region": "occidente",
+    "fecha_registro": "2023-03-29",
+    "preferencias": []
+  },
+  {
+    "customer_id": 169,
+    "nombre": "laura sánchez 169",
+    "email": "user169@mail.com",
+    "fecha_nacimiento": "1981-11-02",
+    "region": "centro",
+    "fecha_registro": "2022-07-23",
+    "preferencias": [
+      "Electrónico",
+      "Hogar",
+      "Lácteo"
+    ]
+  },
+  {
+    "customer_id": 170,
+    "nombre": "Diego Fernández 170",
+    "email": "user170@mail.com",
+    "fecha_nacimiento": "08/05/1998",
+    "region": "Oriente",
+    "fecha_registro": "2023-08-09",
+    "preferencias": [
+      "Limpieza"
+    ]
+  },
+  {
+    "customer_id": 171,
+    "nombre": "LAURA SÁNCHEZ 171",
+    "email": "user171@mail.com",
+    "fecha_nacimiento": "1981-07-18",
+    "region": "centro",
+    "fecha_registro": "2022-01-09",
+    "preferencias": [
+      "Hogar",
+      "Alimento",
+      "Electrónico"
+    ]
+  },
+  {
+    "customer_id": 172,
+    "nombre": "elena díaz 172",
+    "email": " user172@mail.com ",
+    "fecha_nacimiento": "1959-05-27",
+    "region": "Centro",
+    "fecha_registro": "2023-09-14",
+    "preferencias": [
+      "Lácteo",
+      "Electrónico",
+      "Hogar"
+    ]
+  },
+  {
+    "customer_id": 173,
+    "nombre": "Laura Sánchez 173",
+    "email": "user173@mail.com",
+    "fecha_nacimiento": "1974-08-25",
+    "region": "Occ",
+    "fecha_registro": "2023-10-06",
+    "preferencias": [
+      "Limpieza",
+      "Juguete",
+      "Hogar"
+    ]
+  },
+  {
+    "customer_id": 174,
+    "nombre": "LUIS GÓMEZ 174",
+    "email": "user174@mail.com",
+    "fecha_nacimiento": "1958-07-15",
+    "region": "centro",
+    "fecha_registro": "2023-03-28",
+    "preferencias": []
+  },
+  {
+    "customer_id": 175,
+    "nombre": "ana pérez 175",
+    "email": "user175@mail.com",
+    "fecha_nacimiento": "25/09/1987",
+    "region": "C",
+    "fecha_registro": "2023-03-02",
+    "preferencias": [
+      "Limpieza",
+      "Alimento",
+      "Hogar"
+    ]
+  },
+  {
+    "customer_id": 176,
+    "nombre": "Carlos Rodríguez 176",
+    "email": " user176@mail.com ",
+    "fecha_nacimiento": "1973-01-05",
+    "region": "C",
+    "fecha_registro": "2023-06-28",
+    "preferencias": [
+      "Juguete"
+    ]
+  },
+  {
+    "customer_id": 177,
+    "nombre": "JORGE RAMÍREZ 177",
+    "email": "user177@mail.com",
+    "fecha_nacimiento": "1979-06-14",
+    "region": "oriente",
+    "fecha_registro": "2022-10-30",
+    "preferencias": [
+      "Hogar"
+    ]
+  },
+  {
+    "customer_id": 178,
+    "nombre": "laura sánchez 178",
+    "email": "user178@mail.com",
+    "fecha_nacimiento": "1965-05-01",
+    "region": "Centro",
+    "fecha_registro": "2023-11-24",
+    "preferencias": [
+      "Alimento",
+      "Limpieza"
+    ]
+  },
+  {
+    "customer_id": 179,
+    "nombre": "Diego Fernández 179",
+    "email": "user179@mail.com",
+    "fecha_nacimiento": "1987-10-25",
+    "region": "Occidente",
+    "fecha_registro": "2022-09-28",
+    "preferencias": [
+      "Electrónico"
+    ]
+  },
+  {
+    "customer_id": 180,
+    "nombre": "JORGE RAMÍREZ 180",
+    "email": " user180@mail.com ",
+    "fecha_nacimiento": "01/02/1966",
+    "region": "oriente",
+    "fecha_registro": "2023-01-13",
+    "preferencias": []
+  },
+  {
+    "customer_id": 181,
+    "nombre": "juan martínez 181",
+    "email": "user181@mail.com",
+    "fecha_nacimiento": "1989-03-08",
+    "region": "oriente",
+    "fecha_registro": "2022-01-26",
+    "preferencias": [
+      "Hogar",
+      "Alimento",
+      "Limpieza"
+    ]
+  },
+  {
+    "customer_id": 182,
+    "nombre": "Elena Díaz 182",
+    "email": "user182@mail.com",
+    "fecha_nacimiento": "1984-06-05",
+    "region": "centro",
+    "fecha_registro": "2023-10-27",
+    "preferencias": [
+      "Limpieza",
+      "Alimento",
+      "Electrónico"
+    ]
+  },
+  {
+    "customer_id": 183,
+    "nombre": "DIEGO FERNÁNDEZ 183",
+    "email": "user183@mail.com",
+    "fecha_nacimiento": "1965-06-20",
+    "region": "Occidente",
+    "fecha_registro": "2022-11-08",
+    "preferencias": [
+      "Alimento"
+    ]
+  },
+  {
+    "customer_id": 184,
+    "nombre": "sofia torres 184",
+    "email": " user184@mail.com ",
+    "fecha_nacimiento": "1965-06-02",
+    "region": "Ote",
+    "fecha_registro": "2022-05-19",
+    "preferencias": [
+      "Limpieza"
+    ]
+  },
+  {
+    "customer_id": 185,
+    "nombre": "Diego Fernández 185",
+    "email": "user185@mail.com",
+    "fecha_nacimiento": "12/09/1995",
+    "region": "Oriente",
+    "fecha_registro": "2023-08-25",
+    "preferencias": [
+      "Lácteo",
+      "Juguete"
+    ]
+  },
+  {
+    "customer_id": 186,
+    "nombre": "CARLOS RODRÍGUEZ 186",
+    "email": "user186@mail.com",
+    "fecha_nacimiento": "1992-03-21",
+    "region": "occidente",
+    "fecha_registro": "2023-05-17",
+    "preferencias": []
+  },
+  {
+    "customer_id": 187,
+    "nombre": "elena díaz 187",
+    "email": "user187@mail.com",
+    "fecha_nacimiento": "1991-08-13",
+    "region": "Centro",
+    "fecha_registro": "2023-03-31",
+    "preferencias": [
+      "Alimento",
+      "Hogar"
+    ]
+  },
+  {
+    "customer_id": 188,
+    "nombre": "Sofia Torres 188",
+    "email": " user188@mail.com ",
+    "fecha_nacimiento": "1976-03-07",
+    "region": "Ote",
+    "fecha_registro": "2023-10-23",
+    "preferencias": [
+      "Alimento",
+      "Hogar"
+    ]
+  },
+  {
+    "customer_id": 189,
+    "nombre": "LAURA SÁNCHEZ 189",
+    "email": "user189@mail.com",
+    "fecha_nacimiento": "1960-06-07",
+    "region": "occidente",
+    "fecha_registro": "2023-04-11",
+    "preferencias": [
+      "Hogar",
+      "Limpieza"
+    ]
+  },
+  {
+    "customer_id": 190,
+    "nombre": "luis gómez 190",
+    "email": "user190@mail.com",
+    "fecha_nacimiento": "11/01/1974",
+    "region": "Occidente",
+    "fecha_registro": "2022-12-08",
+    "preferencias": [
+      "Lácteo",
+      "Juguete",
+      "Alimento"
+    ]
+  },
+  {
+    "customer_id": 191,
+    "nombre": "María López 191",
+    "email": "user191@mail.com",
+    "fecha_nacimiento": "1966-04-19",
+    "region": "Centro",
+    "fecha_registro": "2022-08-27",
+    "preferencias": [
+      "Limpieza",
+      "Alimento",
+      "Lácteo"
+    ]
+  },
+  {
+    "customer_id": 192,
+    "nombre": "LAURA SÁNCHEZ 192",
+    "email": " user192@mail.com ",
+    "fecha_nacimiento": "1968-03-28",
+    "region": "Occidente",
+    "fecha_registro": "2022-10-11",
+    "preferencias": []
+  },
+  {
+    "customer_id": 193,
+    "nombre": "carlos rodríguez 193",
+    "email": "user193@mail.com",
+    "fecha_nacimiento": "1966-08-30",
+    "region": "Occidente",
+    "fecha_registro": "2022-05-15",
+    "preferencias": [
+      "Hogar",
+      "Limpieza",
+      "Alimento"
+    ]
+  },
+  {
+    "customer_id": 194,
+    "nombre": "Ana Pérez 194",
+    "email": "user194@mail.com",
+    "fecha_nacimiento": "1987-02-20",
+    "region": "C",
+    "fecha_registro": "2022-01-17",
+    "preferencias": [
+      "Juguete"
+    ]
+  },
+  {
+    "customer_id": 195,
+    "nombre": "CARLOS RODRÍGUEZ 195",
+    "email": "user195@mail.com",
+    "fecha_nacimiento": "22/10/1978",
+    "region": "Oriente",
+    "fecha_registro": "2023-06-23",
+    "preferencias": [
+      "Limpieza"
+    ]
+  },
+  {
+    "customer_id": 196,
+    "nombre": "luis gómez 196",
+    "email": " user196@mail.com ",
+    "fecha_nacimiento": "1960-09-13",
+    "region": "Ote",
+    "fecha_registro": "2023-08-31",
+    "preferencias": [
+      "Electrónico",
+      "Hogar"
+    ]
+  },
+  {
+    "customer_id": 197,
+    "nombre": "Luis Gómez 197",
+    "email": "user197@mail.com",
+    "fecha_nacimiento": "1995-07-21",
+    "region": "Ote",
+    "fecha_registro": "2022-11-05",
+    "preferencias": [
+      "Limpieza",
+      "Juguete",
+      "Alimento"
+    ]
+  },
+  {
+    "customer_id": 198,
+    "nombre": "SOFIA TORRES 198",
+    "email": "user198@mail.com",
+    "fecha_nacimiento": "1957-10-17",
+    "region": "Occidente",
+    "fecha_registro": "2023-05-06",
+    "preferencias": []
+  },
+  {
+    "customer_id": 199,
+    "nombre": "diego fernández 199",
+    "email": "user199@mail.com",
+    "fecha_nacimiento": "1993-03-30",
+    "region": "occidente",
+    "fecha_registro": "2022-03-24",
+    "preferencias": [
+      "Alimento",
+      "Electrónico",
+      "Juguete"
+    ]
+  },
+  {
+    "customer_id": 200,
+    "nombre": "Laura Sánchez 200",
+    "email": " user200@mail.com ",
+    "fecha_nacimiento": "22/04/1968",
+    "region": "centro",
+    "fecha_registro": "2023-10-02",
+    "preferencias": [
+      "Limpieza"
+    ]
+  }
+]

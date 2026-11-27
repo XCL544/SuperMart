@@ -1,0 +1,17 @@
+# ==============================================================================
+# SuperMart ETL - Dependencias del Proyecto
+# ==============================================================================
+# El núcleo del ETL (Extractors CSV/JSON/JSONL/XLSX/XML/SQLite, Transformers,
+# Loaders SQLite/PostgreSQL SQL y Tests) funciona 100% con la librería estándar
+# de Python (Python >= 3.10), sin dependencias externas obligatorias.
+#
+# Dependencias opcionales (descomentar solo si se requieren en el entorno):
+# ------------------------------------------------------------------------------
+# Soporte para extracción de archivos Apache Parquet (.parquet / .pq):
+# pyarrow>=15.0.0
+#
+# Soporte opcional alternativo para Parquet / análisis tabular:
+# pandas>=2.2.0
+#
+# Conector directo a PostgreSQL (si se ejecuta el script SQL desde Python):
+# psycopg[binary]>=3.1.0
